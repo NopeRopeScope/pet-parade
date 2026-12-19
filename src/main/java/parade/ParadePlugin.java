@@ -12,7 +12,7 @@ import net.runelite.client.plugins.Plugin;
 import net.runelite.client.plugins.PluginDescriptor;
 import net.runelite.client.callback.ClientThread;
 
-@PluginDescriptor(name="Pet Parade",description="Local house pet formations",enabledByDefault=false)
+@PluginDescriptor(name="Pet Parade",description="Local house pet formations")
 public class ParadePlugin extends Plugin {
  @Inject Client client;
  @Inject net.runelite.client.callback.RenderCallbackManager callbacks;
