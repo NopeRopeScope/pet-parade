@@ -1,0 +1,19 @@
+plugins { id 'java' }
+repositories {
+ maven { url = 'https://repo.runelite.net'; content { includeGroupByRegex('net[.]runelite.*') } }
+ mavenCentral()
+}
+dependencies {
+ compileOnly 'net.runelite:client:latest.release'
+ testImplementation 'net.runelite:client:latest.release'
+ testImplementation 'net.runelite:jshell:latest.release'
+ testImplementation 'junit:junit:4.13.2'
+}
+tasks.withType(JavaCompile).configureEach { options.release.set(11) }
+tasks.register('run', JavaExec) {
+ dependsOn test
+ classpath = sourceSets.test.runtimeClasspath
+ mainClass = 'parade.Launch'
+ jvmArgs '-ea'
+ args '--developer-mode'
+}

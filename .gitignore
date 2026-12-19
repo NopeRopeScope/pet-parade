@@ -1,0 +1,11 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+*.class
+*.jar
+*.log
+.env
+Preview.cmd
+README.txt
